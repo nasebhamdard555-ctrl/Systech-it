@@ -1,6 +1,6 @@
 {
-  "name": "",
-  "description": "",
-  "requestFramePermissions": [],
+  "name": "LedgerPoint Pro",
+  "description": "Universal multi-tenant SaaS accounting and phone shop POS suite with double-entry General Ledger, 15-digit IMEI tracking, offline-first sync, payroll, automated tax reporting, and SaaS licensing.",
+  "requestFramePermissions": ["camera"],
   "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
 }
